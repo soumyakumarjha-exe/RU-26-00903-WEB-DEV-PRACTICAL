@@ -30,68 +30,6 @@ web-development-practicals/
     ├── script.js
     └── photo.svg
 
-🧪 Practicals Overview
-
-#
-
-Practical
-
-Folder / Entry File
-
-Color Theme
-
-Concepts Used
-
-1
-
-My Introduction Page
-
-practical1-introduction/index.html
-
-Cream & Coral
-
-Headings, paragraphs, SVG image, lists, links
-
-2
-
-Student Registration Form
-
-practical2-registration/registration.html
-
-Beige & Mustard
-
-Form inputs, radio buttons, dropdown, validation, table
-
-3
-
-My College Webpage
-
-practical3-college/index.html
-
-Ivory, Navy & Coral
-
-Navigation hover, borders, spacing, course cards, fonts
-
-4
-
-Simple Calculator
-
-practical4-calculator/index.html
-
-Navy, Mustard & Coral
-
-DOM events, arithmetic logic, divide-by-zero & rounding
-
-5
-
-Personal Portfolio Website
-
-portfolio/index.html
-
-Navy-Charcoal, Beige & Coral
-
-Responsive sections, projects, skills, JS message toggle
-
 🚀 How to Run Locally
 
 Download or clone this repository.
