@@ -1,6 +1,6 @@
 Web Development Practical Lab Record
 
-Student: Soumya Kumar JhaProgram: B.Tech CSE (AI & ML) — 1st SemesterUniversity: Rungta International Skills University (RISU), Bhilai ,  ERP- RU-26-00903
+Student: Soumya Kumar JhaProgram: B.Tech CSE (AI & ML) — 1st SemesterUniversity: Rungta International Skills University (RISU), Bhilai ,  ERP- RU-26-00903, SECTION-1J
 
 This repository contains all 5 Web Development practical assignments built using plain HTML5, CSS3, and vanilla JavaScript. No frameworks, libraries, or build tools are required—every page works offline directly in a browser.
 
