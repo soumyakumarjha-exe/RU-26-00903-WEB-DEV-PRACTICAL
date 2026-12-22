@@ -1,0 +1,108 @@
+/* Practical 4 — Cozy Fireplace Palette */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4ebe2;
+  color: #231d1b;
+  line-height: 1.5;
+}
+
+.back-bar {
+  max-width: 390px;
+  margin: 1rem auto 0;
+  padding: 0 1rem;
+}
+
+.back-link {
+  color: #231d1b;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.back-link:hover { color: #b93b2a; }
+
+.wrapper {
+  max-width: 390px;
+  margin: 1rem auto 2rem;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 0.45rem;
+  font-family: Georgia, serif;
+  font-size: 1.65rem;
+  color: #231d1b;
+}
+
+.intro {
+  margin: 0 0 1.15rem;
+  font-size: 0.88rem;
+  color: #5c4b43;
+}
+
+.calculator {
+  background-color: #231d1b;
+  border: 2px solid #3c322e;
+  padding: 1.05rem;
+  border-radius: 18px;
+  box-shadow: 0 16px 34px rgba(35, 29, 27, 0.25);
+}
+
+.display {
+  background-color: #171210;
+  color: #fdf2dc;
+  font-family: monospace;
+  font-size: 1.95rem;
+  text-align: right;
+  padding: 0.95rem 1rem;
+  border-radius: 11px;
+  margin-bottom: 0.95rem;
+  min-height: 64px;
+  border: 1px solid #3c322e;
+  word-break: break-word;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.58rem;
+}
+
+.key {
+  border: none;
+  border-radius: 11px;
+  padding: 0.95rem 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  background-color: #3c322e;
+  color: #fdf2dc;
+  cursor: pointer;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.35);
+  transition: transform 0.08s, background-color 0.14s;
+}
+
+.key:hover { background-color: #4f423d; }
+.key:active { transform: translateY(2px); }
+
+.key-flame {
+  background-color: #d97724;
+  color: #1c1512;
+}
+
+.key-flame:hover { background-color: #ea8834; }
+
+.key-mahogany {
+  background-color: #b93b2a;
+  color: #fdf2dc;
+}
+
+.key-mahogany:hover { background-color: #cf4a38; }
+
+.key-eq { grid-row: span 2; }
+.key-zero { grid-column: span 2; }
+
+button:focus-visible,
+a:focus-visible { outline: 3px solid #f3b55a; outline-offset: 2px; }

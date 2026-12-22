@@ -1,0 +1,176 @@
+/* Practical 2 — Warm Yellow & Warm Greens Palette */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f8f5e6;
+  color: #2a3323;
+  line-height: 1.55;
+}
+
+.back-bar {
+  max-width: 740px;
+  margin: 1rem auto 0;
+  padding: 0 1rem;
+}
+
+.back-link {
+  color: #2a3323;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.back-link:hover { color: #3f6a45; }
+
+.container {
+  max-width: 740px;
+  margin: 1rem auto 2rem;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.card {
+  background-color: #fffef9;
+  border: 1px solid #dfd6b8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(42, 51, 35, 0.06);
+}
+
+.card h1,
+.card h2 {
+  margin: 0;
+  background-color: #e9c440;
+  color: #2a3323;
+  padding: 0.9rem 1.25rem;
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  border-bottom: 2px solid #c9a628;
+}
+
+.card-intro {
+  margin: 0;
+  padding: 0.95rem 1.25rem 0;
+  font-size: 0.92rem;
+  color: #4f5c45;
+}
+
+form {
+  padding: 1.15rem 1.25rem 1.25rem;
+  display: grid;
+  gap: 0.95rem;
+}
+
+.field label,
+legend {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: #2a3323;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 0.58rem 0.72rem;
+  border: 1.5px solid #c7c2a3;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  color: #2a3323;
+}
+
+input:hover,
+select:hover { border-color: #3f6a45; }
+
+.radio-box {
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border: 1.5px solid #c7c2a3;
+  border-radius: 7px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  background-color: #fbfaf0;
+}
+
+.radio-box label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 500;
+  margin: 0;
+  cursor: pointer;
+}
+
+input[type="radio"] { accent-color: #3f6a45; }
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+button {
+  padding: 0.62rem 1.3rem;
+  border: none;
+  border-radius: 7px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background-color: #3f6a45;
+  color: #ffffff;
+}
+
+.btn-submit:hover { background-color: #2f5234; }
+
+.btn-reset {
+  background-color: #ede7c9;
+  color: #2a3323;
+}
+
+.btn-reset:hover { background-color: #ddd4ab; }
+
+.message {
+  margin: 0 1.25rem 1.25rem;
+  font-weight: 600;
+  min-height: 1.2rem;
+}
+
+.message.error { color: #a62b22; }
+.message.success { color: #2f5d35; }
+
+.table-wrap {
+  padding: 1rem 1.25rem 1.25rem;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #dfd6b8;
+  padding: 0.68rem 0.85rem;
+  text-align: left;
+}
+
+th {
+  background-color: #2a3323;
+  color: #f8f5e6;
+}
+
+tr:nth-child(even) td { background-color: #f5f1de; }
+
+:focus-visible { outline: 3px solid #3f6a45; outline-offset: 2px; }

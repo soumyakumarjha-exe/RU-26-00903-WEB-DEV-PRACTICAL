@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="Portrait of Soumya Kumar Jha">
+  <title>Portrait of Soumya Kumar Jha</title>
+  <circle cx="90" cy="90" r="88" fill="#faf5f0" stroke="#e06d53" stroke-width="4"/>
+  <!-- Shoulders -->
+  <path d="M32 162 C36 124, 64 112, 90 112 C116 112, 144 124, 148 162 Z" fill="#2e2421"/>
+  <path d="M74 112 L90 132 L106 112 Z" fill="#e06d53"/>
+  <!-- Neck and Head -->
+  <rect x="78" y="96" width="24" height="22" rx="10" fill="#dca988"/>
+  <circle cx="90" cy="72" r="30" fill="#e7b999"/>
+  <!-- Hair -->
+  <path d="M60 72 C58 44, 78 36, 94 38 C112 40, 122 52, 120 72 C116 58, 106 50, 90 50 C74 50, 64 58, 60 72 Z" fill="#2e2421"/>
+  <!-- Glasses and Eyes -->
+  <rect x="70" y="66" width="16" height="12" rx="4" fill="none" stroke="#e06d53" stroke-width="2"/>
+  <rect x="94" y="66" width="16" height="12" rx="4" fill="none" stroke="#e06d53" stroke-width="2"/>
+  <line x1="86" y1="72" x2="94" y2="72" stroke="#e06d53" stroke-width="2"/>
+  <circle cx="78" cy="72" r="2.2" fill="#2e2421"/>
+  <circle cx="102" cy="72" r="2.2" fill="#2e2421"/>
+  <!-- Smile -->
+  <path d="M81 86 Q90 93 99 86" fill="none" stroke="#8a4738" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,229 @@
+/* Practical 3 — Warm Red & Warm Black (Matches RISU Logo) */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #faf6f2;
+  color: #241f1c;
+  line-height: 1.65;
+}
+
+.back-bar {
+  background-color: #161412;
+  padding: 0.45rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.back-link {
+  color: #faf6f2;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.back-link:hover { color: #e25359; }
+
+header {
+  background-color: #1f1d1b;
+  color: #faf6f2;
+  border-bottom: 4px solid #b92329;
+  padding: 1.35rem 1rem;
+}
+
+.header-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.logo-box {
+  background-color: #ffffff;
+  padding: 0.45rem;
+  border-radius: 12px;
+  border: 2px solid #b92329;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.risu-logo {
+  display: block;
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.brand-text { flex: 1; }
+
+header h1 {
+  margin: 0 0 0.15rem;
+  font-family: Georgia, serif;
+  font-size: clamp(1.35rem, 3.2vw, 2rem);
+  color: #ffffff;
+}
+
+.location {
+  margin: 0 0 0.7rem;
+  color: #d9cfc6;
+  font-size: 0.92rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+nav a {
+  color: #faf6f2;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+  background-color: #b92329;
+  color: #ffffff;
+}
+
+.hero {
+  background: linear-gradient(135deg, #2f2926 0%, #442321 100%);
+  color: #faf6f2;
+  text-align: center;
+  padding: 2.8rem 1rem;
+  border-bottom: 1px solid #e0d5ca;
+}
+
+.hero-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: #b92329;
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.hero h2 {
+  margin: 0 0 0.55rem;
+  font-family: Georgia, serif;
+  font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+}
+
+.hero p {
+  margin: 0;
+  color: #efe5dc;
+  font-size: 1rem;
+}
+
+main {
+  max-width: 980px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+main h2 {
+  font-family: Georgia, serif;
+  color: #1f1d1b;
+  margin: 0 0 0.45rem;
+}
+
+.section-intro {
+  margin: 0 0 1.25rem;
+  color: #5d5148;
+  max-width: 68ch;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.course-box {
+  background-color: #ffffff;
+  border: 1.5px solid #e0d5ca;
+  border-top: 5px solid #1f1d1b;
+  border-radius: 12px;
+  padding: 1.35rem;
+  box-shadow: 0 6px 18px rgba(31, 29, 27, 0.06);
+  transition: transform 0.2s, border-top-color 0.2s;
+}
+
+.course-box:hover {
+  transform: translateY(-4px);
+  border-top-color: #b92329;
+}
+
+.course-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b92329;
+  background-color: #fbe9e9;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+
+.course-box h3 {
+  margin: 0 0 0.55rem;
+  font-family: Georgia, serif;
+  color: #1f1d1b;
+}
+
+.course-box p {
+  margin: 0;
+  color: #4f443d;
+  font-size: 0.94rem;
+}
+
+.info-box {
+  background-color: #ffffff;
+  border: 1px solid #e0d5ca;
+  border-left: 5px solid #b92329;
+  border-radius: 10px;
+  padding: 1.35rem 1.45rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 4px 14px rgba(31, 29, 27, 0.05);
+}
+
+.info-box h2 { margin: 0 0 0.5rem; }
+.info-box p { margin: 0; color: #4a403a; }
+.info-box a { color: #b92329; font-weight: 600; word-break: break-word; }
+
+footer {
+  background-color: #1f1d1b;
+  color: #faf6f2;
+  text-align: center;
+  padding: 1.1rem;
+  border-top: 4px solid #b92329;
+  font-weight: 600;
+}
+
+a:focus-visible { outline: 3px solid #b92329; outline-offset: 2px; }
+
+@media (max-width: 620px) {
+  .header-inner { flex-direction: column; text-align: center; }
+  nav { justify-content: center; }
+}
